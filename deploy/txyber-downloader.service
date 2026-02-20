@@ -1,0 +1,28 @@
+[Unit]
+Description=Txyber Video Downloader (Gunicorn)
+After=network.target
+
+[Service]
+User=www-data
+Group=www-data
+WorkingDirectory=/var/www/txyber-downloader
+Environment="PATH=/var/www/txyber-downloader/venv/bin"
+ExecStart=/var/www/txyber-downloader/venv/bin/gunicorn \
+    app:app \
+    --worker-class gevent \
+    --workers 2 \
+    --bind 127.0.0.1:5000 \
+    --timeout 600 \
+    --keep-alive 5 \
+    --log-level info \
+    --access-logfile /var/log/txyber-downloader/access.log \
+    --error-logfile  /var/log/txyber-downloader/error.log
+ExecReload=/bin/kill -s HUP $MAINPID
+KillMode=mixed
+TimeoutStopSec=30
+PrivateTmp=true
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

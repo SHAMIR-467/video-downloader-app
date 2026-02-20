@@ -1,3 +1,5 @@
-Flask
-yt-dlp
-gunicorn
+Flask==3.0.3
+flask-cors==4.0.1
+yt-dlp>=2024.11.18
+gunicorn==22.0.0
+gevent==24.2.1

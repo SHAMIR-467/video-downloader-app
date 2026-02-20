@@ -1,0 +1,31 @@
+2026-02-20 23:45:03,752 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.40:5000
+2026-02-20 23:45:03,752 [INFO] [33mPress CTRL+C to quit[0m
+2026-02-20 23:46:09,270 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.40:5000
+2026-02-20 23:46:09,270 [INFO] [33mPress CTRL+C to quit[0m
+2026-02-20 23:46:27,867 [INFO] 127.0.0.1 - - [20/Feb/2026 23:46:27] "[36mGET / HTTP/1.1[0m" 304 -
+2026-02-20 23:46:28,045 [INFO] 127.0.0.1 - - [20/Feb/2026 23:46:28] "[36mGET /static/agentic.png HTTP/1.1[0m" 304 -
+2026-02-20 23:46:28,067 [INFO] Health check — FFmpeg: False
+2026-02-20 23:46:28,070 [INFO] 127.0.0.1 - - [20/Feb/2026 23:46:28] "GET /health HTTP/1.1" 200 -
+2026-02-20 23:46:35,625 [INFO] Fetching info for: https://youtube.com/shorts/Ezqqkc27I98?si=u0rJ_-OJRHTq8GR-
+2026-02-20 23:46:37,766 [INFO] Info ok: Konur⚔️Osman Bey🔥Angry Mood 🥵 Osman MoodOff Status 🤬 Osman Attitude Status 😎 #osman #shortsfeed  |  formats: ['360p', '480p', '720p', '1080p', '4k', 'audio']
+2026-02-20 23:46:37,767 [INFO] 127.0.0.1 - - [20/Feb/2026 23:46:37] "POST /info HTTP/1.1" 200 -
+2026-02-20 23:46:40,214 [INFO] Download request  task=dc5a3eab-0d2b-4507-bdd9-057def9ae539  res=720p  url=https://youtube.com/shorts/Ezqqkc27I98?si=u0rJ_-OJRHTq8GR-
+2026-02-20 23:46:40,220 [INFO] FFmpeg available: False
+2026-02-20 23:46:40,385 [INFO] 127.0.0.1 - - [20/Feb/2026 23:46:40] "GET /progress/dc5a3eab-0d2b-4507-bdd9-057def9ae539 HTTP/1.1" 200 -
+2026-02-20 23:46:51,129 [INFO] Found downloaded file: F:\dowmloader\video-downloaders\downloads\dc5a3eab-0d2b-4507-bdd9-057def9ae539\Konur⚔️Osman Bey🔥Angry Mood 🥵 Osman MoodOff Status 🤬 Osman Attitude Status 😎 #osman #shortsfeed.mp4 (6.8 MB)
+2026-02-20 23:46:51,129 [INFO] Sending file: F:\dowmloader\video-downloaders\downloads\dc5a3eab-0d2b-4507-bdd9-057def9ae539\Konur⚔️Osman Bey🔥Angry Mood 🥵 Osman MoodOff Status 🤬 Osman Attitude Status 😎 #osman #shortsfeed.mp4  (6.84 MB)
+2026-02-20 23:46:51,151 [INFO] 127.0.0.1 - - [20/Feb/2026 23:46:51] "POST /download HTTP/1.1" 200 -
+2026-02-20 23:47:02,879 [INFO] Download request  task=41a01e0c-d4a8-4248-82b8-25714dad0f36  res=audio  url=https://youtube.com/shorts/Ezqqkc27I98?si=u0rJ_-OJRHTq8GR-
+2026-02-20 23:47:02,886 [INFO] FFmpeg available: False
+2026-02-20 23:47:03,049 [INFO] 127.0.0.1 - - [20/Feb/2026 23:47:03] "GET /progress/41a01e0c-d4a8-4248-82b8-25714dad0f36 HTTP/1.1" 200 -
+2026-02-20 23:47:07,136 [INFO] Found downloaded file: F:\dowmloader\video-downloaders\downloads\41a01e0c-d4a8-4248-82b8-25714dad0f36\Konur⚔️Osman Bey🔥Angry Mood 🥵 Osman MoodOff Status 🤬 Osman Attitude Status 😎 #osman #shortsfeed.m4a (0.9 MB)
+2026-02-20 23:47:07,137 [INFO] Sending file: F:\dowmloader\video-downloaders\downloads\41a01e0c-d4a8-4248-82b8-25714dad0f36\Konur⚔️Osman Bey🔥Angry Mood 🥵 Osman MoodOff Status 🤬 Osman Attitude Status 😎 #osman #shortsfeed.m4a  (0.92 MB)
+2026-02-20 23:47:07,150 [INFO] 127.0.0.1 - - [20/Feb/2026 23:47:07] "POST /download HTTP/1.1" 200 -
+2026-02-20 23:51:51,152 [DEBUG] Cleaned up task dir: F:\dowmloader\video-downloaders\downloads\dc5a3eab-0d2b-4507-bdd9-057def9ae539
+2026-02-20 23:52:07,153 [DEBUG] Cleaned up task dir: F:\dowmloader\video-downloaders\downloads\41a01e0c-d4a8-4248-82b8-25714dad0f36
